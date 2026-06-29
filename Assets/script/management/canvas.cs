@@ -17,5 +17,5 @@ public class canvas : MonoBehaviour
     {
         cartel.text = _texto; // Imprime los datos de la pantalla actual
 
-    }
+    }// desde ERIKA
 }

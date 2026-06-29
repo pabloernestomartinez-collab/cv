@@ -10,7 +10,7 @@ public class perro : MonoBehaviour
     private NavMeshAgent _agent;
 
 
-    private void Start()
+    private void Start()// desde erika
     {
         _agent = GetComponent<NavMeshAgent>();
         _agent.updateRotation = false;
